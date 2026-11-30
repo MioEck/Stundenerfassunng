@@ -105,7 +105,14 @@
       "kurs": "Kurs 217",
       "erstellt": "2026-11-26T15:51:35.186Z",
       "status": "verworfen"
+    },
+    {
+      "id": "211_2026-11-30_mx2slban",
+      "datum": "2026-11-30",
+      "kurs": "Kurs 211",
+      "erstellt": "2026-11-30T04:53:03.215Z",
+      "status": "offen"
     }
   ],
-  "aktualisiert": "2026-11-26T15:51:52.372Z"
+  "aktualisiert": "2026-11-30T04:53:04.046Z"
 }
