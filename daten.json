@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-05T19:00:57.851Z",
+  "aktualisiert": "2026-12-05T19:02:59.762Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -2764,7 +2764,7 @@
     {
       "datum": "2026-11-14",
       "beginn": "11:00",
-      "ende": "22:15",
+      "ende": "22:40",
       "kurs": "Sonderfahrt",
       "sonderfahrt": "Sev",
       "pause": "",
@@ -2900,15 +2900,6 @@
       "pause": ""
     },
     {
-      "datum": "2026-11-28",
-      "beginn": "06:13",
-      "ende": "17:00",
-      "kurs": "Kurs 214",
-      "sonderfahrt": "",
-      "pause": "",
-      "extraStunden": 9.78
-    },
-    {
       "datum": "2026-11-29",
       "beginn": "",
       "ende": "",
@@ -3008,9 +2999,10 @@
     "2026-11-05|03:50|Kurs 211 + Test",
     "2026-11-14|12:44|Sonderfahrt",
     "2026-11-16|00:00|Sonderfahrt",
-    "2026-11-21|04:00|Sonderfahrt",
     "2026-11-16|23:59|Sonderfahrt",
+    "2026-11-15|00:00|Sonderfahrt",
     "2026-11-19|04:16|Sonderfahrt",
-    "2026-11-15|00:00|Sonderfahrt"
+    "2026-11-21|04:00|Sonderfahrt",
+    "2026-11-28|06:13|Kurs 214"
   ]
 }
