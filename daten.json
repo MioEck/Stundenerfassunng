@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-02T15:14:52.721Z",
+  "aktualisiert": "2026-12-05T11:09:59.634Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -2941,6 +2941,17 @@
       "sonderfahrt": "",
       "pause": "",
       "extraStunden": 10.47
+    },
+    {
+      "datum": "2026-12-04",
+      "beginn": "16:20",
+      "ende": "03:10",
+      "kurs": "Sonderfahrt",
+      "sonderfahrt": "Rendsburg",
+      "pause": "3 min",
+      "uebernachtung": false,
+      "doppelbesatzung": false,
+      "endeDatum": "2026-12-05"
     }
   ],
   "geloescht": [
