@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-09T10:06:44.274Z",
+  "aktualisiert": "2026-12-09T10:07:47.924Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -2960,6 +2960,15 @@
       "uebernachtung": false,
       "doppelbesatzung": false,
       "endeDatum": "2026-12-05"
+    },
+    {
+      "datum": "2026-12-07",
+      "beginn": "08:23",
+      "ende": "08:23",
+      "kurs": "Kurs 212 + Mohrkirch",
+      "sonderfahrt": "Mohrkirch",
+      "pause": "",
+      "extraStunden": 6.483333333333333
     },
     {
       "datum": "2026-12-08",
