@@ -133,7 +133,14 @@
       "kurs": "Kurs 215",
       "erstellt": "2026-12-09T10:05:57.926Z",
       "status": "erledigt"
+    },
+    {
+      "id": "215_2026-12-10_mxh5d2ui",
+      "datum": "2026-12-10",
+      "kurs": "Kurs 215",
+      "erstellt": "2026-12-10T05:59:20.490Z",
+      "status": "offen"
     }
   ],
-  "aktualisiert": "2026-12-09T10:06:16.895Z"
+  "aktualisiert": "2026-12-10T05:59:21.318Z"
 }
