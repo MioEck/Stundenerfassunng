@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-15T07:15:14.950Z",
+  "aktualisiert": "2026-12-15T07:16:16.665Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -3033,7 +3033,7 @@
     {
       "datum": "2026-12-14",
       "beginn": "09:00",
-      "ende": "15:00",
+      "ende": "16:30",
       "kurs": "Sonderfahrt",
       "sonderfahrt": "Werkstatt",
       "pause": "",
