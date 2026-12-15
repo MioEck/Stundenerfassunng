@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-15T07:13:13.670Z",
+  "aktualisiert": "2026-12-15T07:13:37.173Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -2995,6 +2995,15 @@
       "sonderfahrt": "",
       "pause": "",
       "extraStunden": 10.47
+    },
+    {
+      "datum": "2026-12-13",
+      "beginn": "07:49",
+      "ende": "20:25",
+      "kurs": "Kurs 811",
+      "sonderfahrt": "",
+      "pause": "",
+      "extraStunden": 11.6
     }
   ],
   "geloescht": [
