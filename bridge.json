@@ -140,7 +140,14 @@
       "kurs": "Kurs 215",
       "erstellt": "2026-12-10T05:59:20.490Z",
       "status": "verworfen"
+    },
+    {
+      "id": "216_2026-12-17_mxrh0fkl",
+      "datum": "2026-12-17",
+      "kurs": "Kurs 216",
+      "erstellt": "2026-12-17T11:23:07.605Z",
+      "status": "offen"
     }
   ],
-  "aktualisiert": "2026-12-15T07:15:30.030Z"
+  "aktualisiert": "2026-12-17T11:23:08.484Z"
 }
