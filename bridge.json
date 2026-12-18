@@ -147,7 +147,14 @@
       "kurs": "Kurs 216",
       "erstellt": "2026-12-17T11:23:07.605Z",
       "status": "erledigt"
+    },
+    {
+      "id": "217_2026-12-18_mxsy556g",
+      "datum": "2026-12-18",
+      "kurs": "Kurs 217",
+      "erstellt": "2026-12-18T12:10:27.065Z",
+      "status": "offen"
     }
   ],
-  "aktualisiert": "2026-12-18T06:03:40.613Z"
+  "aktualisiert": "2026-12-18T12:10:28.058Z"
 }
