@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-15T07:16:16.665Z",
+  "aktualisiert": "2026-12-18T06:03:43.263Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -3039,6 +3039,15 @@
       "pause": "",
       "uebernachtung": false,
       "doppelbesatzung": false
+    },
+    {
+      "datum": "2026-12-17",
+      "beginn": "11:56",
+      "ende": "23:18",
+      "kurs": "Kurs 216",
+      "sonderfahrt": "",
+      "pause": "",
+      "extraStunden": 10.37
     }
   ],
   "geloescht": [
