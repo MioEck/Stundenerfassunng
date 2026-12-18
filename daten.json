@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-18T13:09:35.889Z",
+  "aktualisiert": "2026-12-18T13:11:41.061Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -3045,6 +3045,16 @@
       "ende": "16:30",
       "kurs": "Sonderfahrt",
       "sonderfahrt": "Werkstatt",
+      "pause": "",
+      "uebernachtung": false,
+      "doppelbesatzung": false
+    },
+    {
+      "datum": "2026-12-15",
+      "beginn": "09:09",
+      "ende": "14:00",
+      "kurs": "Sonderfahrt",
+      "sonderfahrt": "Bad Oldesloe",
       "pause": "",
       "uebernachtung": false,
       "doppelbesatzung": false
