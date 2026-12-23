@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-23T06:29:03.065Z",
+  "aktualisiert": "2026-12-23T06:29:07.886Z",
   "eintraege": [
     {
       "datum": "2026-01-01",
@@ -3080,6 +3080,14 @@
       "beginn": "",
       "ende": "",
       "kurs": "Frei",
+      "sonderfahrt": "",
+      "pause": ""
+    },
+    {
+      "datum": "2026-12-20",
+      "beginn": "",
+      "ende": "",
+      "kurs": "Urlaub",
       "sonderfahrt": "",
       "pause": ""
     },
