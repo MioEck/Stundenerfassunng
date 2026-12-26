@@ -154,7 +154,14 @@
       "kurs": "Kurs 217",
       "erstellt": "2026-12-18T12:10:27.065Z",
       "status": "erledigt"
+    },
+    {
+      "id": "811_2026-12-26_my4147j9",
+      "datum": "2026-12-26",
+      "kurs": "Kurs 811",
+      "erstellt": "2026-12-26T06:19:10.245Z",
+      "status": "offen"
     }
   ],
-  "aktualisiert": "2026-12-18T13:09:06.282Z"
+  "aktualisiert": "2026-12-26T06:19:10.880Z"
 }
