@@ -427,7 +427,7 @@ input:focus, select:focus {
         <h1>Stundenzettel</h1>
         <div class="subtitle">Der Riesebyer Kreutzer · Rieseby</div>
       </div>
-      <span class="version">v1.40</span>
+      <span class="version">v1.41</span>
     </div>
   </header>
 
@@ -716,14 +716,15 @@ input:focus, select:focus {
 <div id="toast" class="toast"></div>
 
 <script>
+// Kurs 211–217: Dienstbeginn/-ende und bezahlte Arbeitszeit (Industriestunden) laut Kursübersichten ab 01.01.2027
 const KURSE = {
-  "211": { beginn: "04:27", ende: "08:53", tage: "Mo-Fr Schulzeit" },
-  "212": { beginn: "04:38", ende: "08:23", tage: "Mo-Fr Schulzeit" },
-  "213": { beginn: "05:51", ende: "15:32", stunden: 8.23, tage: "Mo-Fr Schulzeit" },
-  "214": { beginn: "06:13", ende: "17:00", stunden: 9.78, tage: "Mo-Fr Schulzeit" },
+  "211": { beginn: "04:27", ende: "08:53", stunden: 4.43, tage: "Mo-Fr Schulzeit" },
+  "212": { beginn: "04:38", ende: "08:23", stunden: 3.75, tage: "Mo-Fr Schulzeit" },
+  "213": { beginn: "06:01", ende: "15:32", stunden: 8.07, tage: "Mo-Fr Schulzeit" },
+  "214": { beginn: "06:13", ende: "17:01", stunden: 9.80, tage: "Mo-Fr Schulzeit" },
   "215": { beginn: "06:40", ende: "18:08", stunden: 10.47, tage: "Mo-Fr Schulzeit" },
   "216": { beginn: "11:56", ende: "23:18", stunden: 10.37, tage: "Mo-Fr Schulzeit" },
-  "217": { beginn: "12:43", ende: "23:40", tage: "Mo-Fr" },
+  "217": { beginn: "12:43", ende: "23:40", stunden: 9.95, tage: "Mo-Fr Schulzeit" },
   "411": { beginn: "04:38", ende: "11:29", tage: "Mo-Fr Ferienzeit" },
   "412": { beginn: "08:25", ende: "18:55", tage: "Mo-Fr Ferienzeit" },
   "413": { beginn: "07:21", ende: "18:37", tage: "Mo-Fr Ferienzeit" },
